@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>西儒耳目資字音查詢</title>
+<meta name="description" content="查詢《西儒耳目資》字音：拼音、Unt 轉寫國際音標與原書注音並列；支援簡體、繁體、香港／臺灣字形及異體字。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="page">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="seal" aria-hidden="true">西</div>
+        <div class="brand-text">
+          <div class="brand-kicker">Xiru Ermuzi · Ming Phonology</div>
+          <h1><span id="titleA">西儒耳目資</span><span class="title-sep"></span><span id="titleB" class="accent">字音查詢</span></h1>
+        </div>
+      </div>
+      <div class="lang-switcher" id="langSwitcher" role="group" aria-label="介面語言">
+        <button type="button" data-lang="zh">中</button>
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="ja">日</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <p class="subtitle" id="subtitle">查詢《西儒耳目資》所載單字讀音，並列本方案拼音、Unt 轉寫國際音標與原書注音。</p>
+
+    <form id="searchForm" class="search-form" autocomplete="off">
+      <input id="charInput" type="search" spellcheck="false" enterkeyhint="search"
+             placeholder="請輸入漢字（如：西、國、月）或拼音（如：si、chun），單次最多 30 字"
+             aria-label="查詢內容">
+      <button id="searchBtn" type="submit">查詢</button>
+    </form>
+
+    <div class="chips" id="chips"></div>
+    <div id="message" class="message" role="status" aria-live="polite"></div>
+
+    <div class="meta" id="meta"></div>
+    <div class="legend" id="legend"></div>
+
+    <button type="button" class="scheme-bar" id="schemeOpen" aria-haspopup="dialog">
+      <span class="scheme-icon" aria-hidden="true">韻</span>
+      <span id="schemeText"></span>
+      <span class="scheme-more" id="schemeMore"></span>
+    </button>
+
+    <div id="results" class="results"></div>
+    <div class="langDiag" id="langDiag" hidden></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section class="about">
+        <h2 id="aboutTitle">關於本站</h2>
+        <p id="aboutBody"></p>
+        <p class="eco-links"><span id="aboutLinksLabel"></span>
+          <a href="https://github.com/SiqYin/siqyin-pinyin-xiruermuzi" target="_blank" rel="noopener" id="linkScheme">西儒耳目資拼音方案</a>
+          ｜
+          <a href="https://github.com/SiqYin/mingmohanyu-shurufa" target="_blank" rel="noopener" id="linkIme">明末漢語拼音輸入法</a>
+        </p>
+      </section>
+      <p class="footer-note" id="footerNote"></p>
+    </div>
+  </footer>
+</div>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button type="button" class="modal-close" id="modalClose" aria-label="關閉">×</button>
+    <h2 id="modalTitle"></h2>
+    <p id="modalLead"></p>
+    <ul id="modalBullets"></ul>
+    <div class="tone-table" id="toneTable"></div>
+    <div class="modal-links" id="modalLinks"></div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
