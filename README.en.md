@@ -109,7 +109,7 @@ Thus simplified 「国」 finds 「國」, 「悬」 finds 「縣」, 「恤」 
 
 ## 5. Interface language selection
 
-Three languages are supported: **Chinese (Taiwan Traditional)**, **English** and **Japanese**; Chinese is the default. The order of decision is:
+Three languages are supported: **Chinese (Taiwan Traditional)**, **English** and **Japanese**. The order of decision is:
 
 1. URL parameter `?lang=zh|en|ja` forces a language; `?lang=auto` clears the manual choice; `?lang=debug` shows the decision on the page.
 2. A manual choice stored in `localStorage` (set by the switcher at the top right).
