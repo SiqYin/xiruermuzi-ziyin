@@ -123,14 +123,18 @@
 
 ## 6. 拼音方案の概要
 
-本サイトの拼音は系列リポジトリ [siqyin-pinyin-xiruermuzi](https://github.com/SiqYin/siqyin-pinyin-xiruermuzi) の方案です。
+本サイトの拼音は系列リポジトリ [siqyin-pinyin-xiruermuzi](https://github.com/SiqYin/siqyin-pinyin-xiruermuzi) の方案です。下図は方案の概要と表記規則の例図です。
+
+![西儒耳目資拼音方案の概要](images/scheme-overview.ja.png)
+
+![表記規則](images/scheme-rules.ja.png)
 
 - 声母 21（ゼロ声母を含む）、韻母 62（舒声 45・入声 17）。
 - 声調は数字 1–5 を音節末に付し、入声は韻尾 `-q` を伴う。
-- 舌尖・央母音：`î` [ɨ]/[ɪ]、`y` [ɯ]、`û` [ʉ]/[ʊ]/[ɵ]；`é` [ɛ] と `e` [ə] を区別。
-- 合口韻は実際の音価に従う：`ui` [uj]、`uei` [uei]–[wəj]、`un` [un]、`uen` [uən]–[wən]。原書の `oei`（ポルトガル語的正書法の影響）は一律 `uei`。
+- 舌尖・央母音：`î` [ɨ]（`în` [ɨn]、`îng` [ɨŋ]；`iq` [ɪʔ]）、`y` [ɯ]、`û` [ʉ]/[ʊ]/[ɵ]；`é` [ɛ] と `e` [ə] を区別。
+- 合口韻：`ui` [uj]、`uei` [uj~wəj]、`un` [un]、`uen` [un~wən]。原書の `oei` は拼音列で `uei` と書く。
 - 韻母 `ao` は `au`、`iao` は `iau`、`yao` は `yau`（刀 `dau`・蕭 `siau`・腰 `yau`）。
-- ゼロ声母の斉歯韻は `y`、合口韻は `w` で始める。`yi`・`wu` は保持し、唯一の例外は `yiuq`（玉・欲、`yuq` と対立）。`yun`・`yué` などは `iun`・`iué` と書かない。
+- ゼロ声母の斉歯韻は `y`、合口韻は `w` で始める。`yi`・`wu` は保持し、例外は `yiuq`（玉・欲、`yuq` と並存）。`yun`・`yué` などは `iun`・`iué` と書かない。`ium` のゼロ声母形は `yung` と書きます：ここでは [juŋ] の `u` が `y`（`yu`）と混同されない（`yiuq`／`yuq` と同様）ため、理論上は `yiung` となりますが、`yiung`／`yung` は対立しないので `yung` と簡略化します。
 
 声母・韻母・音素の完全な対応表は[拼音方案リポジトリ](https://github.com/SiqYin/siqyin-pinyin-xiruermuzi)を参照してください。
 
@@ -161,6 +165,7 @@ xiruermuzi-ziyin/
 ├── assets/
 │   ├── style.css              スタイル（朱紅・白・淡青）
 │   └── app.js                 検索・言語判定・異体字・モーダル
+├── images/                    三言語の例図（概要、表記規則）
 ├── data/
 │   ├── xiru.json              字頭と読音（10,453 字／14,480 項目）
 │   ├── variants.json          異体字対映・規範字形・簡体字

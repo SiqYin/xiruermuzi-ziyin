@@ -63,9 +63,9 @@
    "modalBullets": [
     "聲母 21 個（含零聲母）；韻母 62 個（舒聲 45、入聲 17）。",
     "聲調五類：陰平 1、陽平 2、上聲 3、去聲 4、入聲 5，數字標於音節末尾；入聲另以韻尾 -q 表喉塞音 [ʔ]。",
-    "國際音標依 UntPhesoca（phesoca）〈AWs-343《西儒耳目資》音系〉轉寫；拼音為本方案拼寫，變體字母 û、î、é 分別表 [ʉ]/[ʊ]/[ɵ]、[ɨ]/[ɪ]、[ɛ]。",
-    "韻母 ao 作 au、iao 作 iau；原書 oei 依實際音值作 uei；ui／uei 與 un／uen 隨實際音值分寫。",
-    "零聲母齊齒韻以 y 起首、合口韻以 w 起首；yi、wu 保留；唯一例外為 yiuq（玉、欲），與 yuq 對立；yun、yué 等不寫作 iun、iué。",
+    "國際音標依 UntPhesoca（phesoca）〈AWs-343《西儒耳目資》音系〉轉寫；拼音為本方案拼寫，變體字母 û、î、é 分別表 [ʉ]/[ʊ]/[ɵ]、[ɨ]、[ɛ]；入聲 iq 表 [ɪʔ]。",
+    "韻母 ao 作 au、iao 作 iau；原書 ui／uei／oei 行拼音列作 ui／uei，un／uen 行拼音列作 un／uen。",
+    "零聲母齊齒韻以 y 起首、合口韻以 w 起首；yi、wu 保留；例外為 yiuq（玉、欲），與 yuq 並存；yun、yué 等不寫作 iun、iué。ium 的零聲母作 yung：此處 [juŋ] 的 u 不與 y（yu）相混（與 yiuq／yuq 同理），理論上應作 yiung，但因不構成 yiung／yung 對立，故簡寫為 yung。",
     "本站相容簡體、繁體、香港／臺灣標準字形與異體字：輸入任一形式，均自動對映至西表字頭。"
    ],
    "modalLinks": "相關專案：",
@@ -146,9 +146,9 @@
    "modalBullets": [
     "21 initials (including the zero initial) and 62 finals (45 open-syllable finals and 17 entering-tone finals).",
     "Five tones: yin-ping 1, yang-ping 2, shang 3, qu 4 and ru 5, written as digits at the end of a syllable; the entering tone also takes the coda -q for the glottal stop [ʔ].",
-    "IPA follows UntPhesoca (phesoca), “AWs-343 Xiru Ermuzi phonology”; pinyin is this scheme's spelling, in which û, î and é stand for [ʉ]/[ʊ]/[ɵ], [ɨ]/[ɪ] and [ɛ].",
-    "Final ao is written au and iao is written iau; source oei is written uei according to actual sound; ui/uei and un/uen follow actual sound values.",
-    "Zero-initial i-medial finals begin with y and u-medial finals with w; yi and wu are retained. The only exception is yiuq (玉, 欲), contrasting with yuq; yun, yué and the like are never written iun or iué.",
+    "IPA follows UntPhesoca (phesoca), “AWs-343 Xiru Ermuzi phonology”; pinyin is this scheme's spelling, in which û, î and é stand for [ʉ]/[ʊ]/[ɵ], [ɨ] and [ɛ]; entering-tone iq stands for [ɪʔ].",
+    "Final ao is written au and iao is written iau; source ui/uei/oei rows are written ui/uei in pinyin, and un/uen rows are written un/uen.",
+    "Zero-initial i-medial finals begin with y and u-medial finals with w; yi and wu are retained. The exception is yiuq (玉, 欲), which coexists with yuq; yun, yué and the like are never written iun or iué. The zero-initial form of ium is written yung: here the u of [juŋ] does not merge with y (yu) (as with yiuq/yuq), so it would theoretically be yiung, but since yiung and yung do not contrast, it is abbreviated to yung.",
     "Simplified, traditional, Hong Kong/Taiwan standard and variant characters are all supported: any form entered is mapped automatically to the head characters of the source table."
    ],
    "modalLinks": "Related projects:",
@@ -229,9 +229,9 @@
    "modalBullets": [
     "声母 21（ゼロ声母を含む）、韻母 62（舒声 45・入声 17）。",
     "声調は陰平 1・陽平 2・上声 3・去声 4・入声 5 の五声で、数字を音節末に付します。入声はさらに韻尾 -q で声門閉鎖音 [ʔ] を表します。",
-    "国際音標は UntPhesoca（phesoca）「AWs-343『西儒耳目資』音系」による転写です。拼音は本方案の表記で、û・î・é はそれぞれ [ʉ]/[ʊ]/[ɵ]、[ɨ]/[ɪ]、[ɛ] を表します。",
-    "韻母 ao は au、iao は iau と表記します。原書の oei は実際の音価に従って uei とし、ui／uei および un／uen も実際の音価に従います。",
-    "ゼロ声母の斉歯韻は y、合口韻は w で始めます。yi・wu は保持し、唯一の例外は yiuq（玉・欲）で yuq と対立させます。yun・yué などは iun・iué と書きません。",
+    "国際音標は UntPhesoca（phesoca）「AWs-343『西儒耳目資』音系」による転写です。拼音は本方案の表記で、û・î・é はそれぞれ [ʉ]/[ʊ]/[ɵ]、[ɨ]、[ɛ] を表します。入声 iq は [ɪʔ] です。",
+    "韻母 ao は au、iao は iau と表記します。原書の ui／uei／oei 行は拼音列で ui／uei、un／uen 行は un／uen と書きます。",
+    "ゼロ声母の斉歯韻は y、合口韻は w で始めます。yi・wu は保持し、例外は yiuq（玉・欲）で yuq と並存します。yun・yué などは iun・iué と書きません。ium のゼロ声母形は yung と書きます：ここでは [juŋ] の u が y（yu）と混同されない（yiuq／yuq と同様）ため、理論上は yiung となりますが、yiung／yung は対立しないので yung と簡略化します。",
     "簡体字・繁体字・香港／台湾標準字形・異体字に対応し、いずれの字形で検索しても原表の字頭へ自動的に対応付けます。"
    ],
    "modalLinks": "関連プロジェクト：",

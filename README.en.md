@@ -123,14 +123,18 @@ Three languages are supported: **Chinese (Taiwan Traditional)**, **English** and
 
 ## 6. Pinyin scheme summary
 
-This is the scheme of the sibling repository [siqyin-pinyin-xiruermuzi](https://github.com/SiqYin/siqyin-pinyin-xiruermuzi):
+This is the scheme of the sibling repository [siqyin-pinyin-xiruermuzi](https://github.com/SiqYin/siqyin-pinyin-xiruermuzi). The figures below show the scheme at a glance and its spelling rules, followed by the key points:
+
+![Xiru Ermuzi Pinyin Scheme overview](images/scheme-overview.en.png)
+
+![Spelling rules](images/scheme-rules.en.png)
 
 - 21 initials (including the zero initial) and 62 finals (45 open-syllable, 17 entering-tone).
 - Five tones, written as digits 1–5 at the end of a syllable; entering-tone syllables also carry `-q`.
-- Apical and central vowels: `î` [ɨ]/[ɪ], `y` [ɯ], `û` [ʉ]/[ʊ]/[ɵ]; `é` [ɛ] is distinguished from `e` [ə].
-- Closed finals follow actual sound values: `ui` [uj], `uei` [uei]–[wəj]; `un` [un], `uen` [uən]–[wən]; source `oei` (Portuguese-influenced) is written `uei`.
+- Apical and central vowels: `î` [ɨ] (`în` [ɨn], `îng` [ɨŋ]; `iq` [ɪʔ]), `y` [ɯ], `û` [ʉ]/[ʊ]/[ɵ]; `é` [ɛ] is distinguished from `e` [ə].
+- Closed finals: `ui` [uj], `uei` [uj~wəj]; `un` [un], `uen` [un~wən]; source `oei` is written `uei` in the pinyin column.
 - Final `ao` is written `au`, `iao` as `iau`, `yao` as `yau` (刀 `dau`, 蕭 `siau`, 腰 `yau`).
-- Zero-initial i-medial finals start with `y`, u-medial finals with `w`; `yi` and `wu` are retained; the sole exception is `yiuq` (玉, 欲), contrasting with `yuq`; `yun`, `yué` etc. are never written `iun`, `iué`.
+- Zero-initial i-medial finals start with `y`, u-medial finals with `w`; `yi` and `wu` are retained; the exception is `yiuq` (玉, 欲), which coexists with `yuq`; `yun`, `yué` etc. are never written `iun`, `iué`. The zero-initial form of `ium` is written `yung`: here the `u` of [juŋ] does not merge with `y` (`yu`) (as with `yiuq`/`yuq`), so it would theoretically be `yiung`, but since `yiung` and `yung` do not contrast, it is abbreviated to `yung`.
 
 For the full tables of initials, finals and phonemes, see the [pinyin scheme repository](https://github.com/SiqYin/siqyin-pinyin-xiruermuzi).
 
@@ -161,6 +165,7 @@ xiruermuzi-ziyin/
 ├── assets/
 │   ├── style.css              styles (vermilion, white, pale blue)
 │   └── app.js                 search, language detection, variants, modal
+├── images/                    localized figures (overview, spelling rules)
 ├── data/
 │   ├── xiru.json              characters and readings (10,453 / 14,480)
 │   ├── variants.json          variant map, standard and simplified forms

@@ -123,14 +123,20 @@
 
 ## 六、拼音方案摘要
 
-本方案即系列倉庫 [西儒耳目資拼音方案](https://github.com/SiqYin/siqyin-pinyin-xiruermuzi)，要點如下：
+本方案即系列倉庫 [西儒耳目資拼音方案](https://github.com/SiqYin/siqyin-pinyin-xiruermuzi)。下圖為方案總覽與拼寫規則例圖，要點列於其後：
+
+![西儒耳目資拼音方案總覽](images/scheme-overview.zh-Hant.png)
+
+![拼寫規則例解](images/scheme-rules.zh-Hant.png)
+
+要點如下：
 
 - 聲母 21 個（含零聲母），韻母 62 個（舒聲 45、入聲 17）。
 - 聲調五類以數字 1–5 標於音節末；入聲另帶韻尾 `-q`。
-- 舌尖元音：`î` [ɨ]／[ɪ]、`y` [ɯ]、`û` [ʉ]／[ʊ]／[ɵ]；`é` [ɛ] 與 `e` [ə] 分立。
-- 合口韻依實際音值：`ui` [uj]、`uei` [uei]～[wəj]；`un` [un]、`uen` [uən]～[wən]；原書受葡萄牙文正字法影響之 `oei` 一律作 `uei`。
+- 舌尖元音：`î` [ɨ]（`în` [ɨn]、`îng` [ɨŋ]；`iq` [ɪʔ]）、`y` [ɯ]、`û` [ʉ]／[ʊ]／[ɵ]；`é` [ɛ] 與 `e` [ə] 分立。
+- 合口韻：`ui` [uj]、`uei` [uj~wəj]；`un` [un]、`uen` [un~wən]；原書 `oei` 拼寫在拼音列作 `uei`。
 - 韻母 `ao` 作 `au`、`iao` 作 `iau`、`yao` 作 `yau`（如 刀 `dau`、蕭 `siau`、腰 `yau`）。
-- 零聲母齊齒韻以 `y` 起首、合口韻以 `w` 起首；`yi`、`wu` 保留，唯一例外為 `yiuq`（玉、欲，與 `yuq` 對立）；`yun`、`yué` 等不寫作 `iun`、`iué`。
+- 零聲母齊齒韻以 `y` 起首、合口韻以 `w` 起首；`yi`、`wu` 保留，例外為 `yiuq`（玉、欲，與 `yuq` 並存）；`yun`、`yué` 等不寫作 `iun`、`iué`。`ium` 的零聲母作 `yung`：此處 [juŋ] 的 `u` 不與 `y`（`yu`）相混（與 `yiuq`／`yuq` 同理），理論上應作 `yiung`，但因不構成 `yiung`／`yung` 對立，故簡寫為 `yung`。
 
 完整聲母、韻母、音素對照表請見[拼音方案倉庫](https://github.com/SiqYin/siqyin-pinyin-xiruermuzi)。
 
@@ -161,6 +167,7 @@ xiruermuzi-ziyin/
 ├── assets/
 │   ├── style.css              樣式（朱紅、素白、淡青）
 │   └── app.js                 查詢、語言判定、異體對映、浮窗
+├── images/                    三語例圖（總覽、拼寫規則）
 ├── data/
 │   ├── xiru.json              字頭與讀音資料（10,453 字／14,480 條）
 │   ├── variants.json          異體字對映、規範字形、簡體字
