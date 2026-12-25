@@ -312,13 +312,28 @@ def main():
             seen[ch].add(key)
             readings[ch].append(dict(base, half=(ch in c7 and ch not in c6)))
 
+    # 載入全庫讀音優先級表（若存在）：按 Tier 1 存古 -> 創新 -> T2 -> T3 -> T4 排序，絕不刪除任何讀音
+    pri_map = {}  # (src, ch, py, tone) -> (tier, priority)
+    pri_path = ROOT.parent / "mingmohanyu-shurufa" / "tools" / "reading_priority.tsv"
+    if pri_path.exists():
+        for pr in csv.DictReader(pri_path.read_text(encoding="utf-8").splitlines(), delimiter="\t"):
+            key = (pr["來源"], pr["漢字"], pr["拼音"], int(pr["聲調"]))
+            val = (int(pr["層級"]), int(pr["優先分"]))
+            old = pri_map.get(key)
+            if old is None or val[0] < old[0] or (val[0] == old[0] and val[1] > old[1]):
+                pri_map[key] = val
+
+    def reading_sort_key(src_tag, ch, r):
+        t, p = pri_map.get((src_tag, ch, r["pinyin"], r["tone"]), (2, 3000))
+        return (t, -p, tone_rank.get(r["tone"], 9), r["pinyin"], r["xiru"])
+
     records = []
     tone_rank = {1: 1, 2: 2, 3: 3, 4: 4, 5: 5}
     for ch in sorted(readings, key=lambda x: ord(x)):
         items = readings[ch]
-        # 同一字、同拼音、同聲調、同 IPA 但原書拼法不同（如 ue/uȯ）：只留第一條
+        # 同一字、同拼音、同聲調、同 IPA 但原書拼法不同（如 ue/uȯ）：只留優先級最高者
         dedup, seen2 = [], set()
-        for it in sorted(items, key=lambda r: (tone_rank.get(r["tone"], 9), r["pinyin"], r["xiru"])):
+        for it in sorted(items, key=lambda r: reading_sort_key("ORIG", ch, r)):
             k = (it["pinyin"], it["tone"], it["ipa"])
             if k in seen2:
                 continue
@@ -348,7 +363,7 @@ def main():
             })
         ai_chars = 0
         for ch in sorted(ai_readings, key=ord):
-            items = sorted(ai_readings[ch], key=lambda r: (tone_rank.get(r["tone"], 9), r["pinyin"], r["xiru"]))
+            items = sorted(ai_readings[ch], key=lambda r: reading_sort_key("AI", ch, r))
             records.append({"character": ch, "readings": items})
             ai_chars += 1
         print(f"AI 推導字頭 {ai_chars}、讀音 {sum(len(v) for v in ai_readings.values())}")
