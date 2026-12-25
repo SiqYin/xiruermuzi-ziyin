@@ -162,6 +162,7 @@
 ```text
 xiruermuzi-ziyin/
 ├── index.html                 検索ページ
+├── favicon.ico                タブ用アイコン（朱紅の「明」、16/32 PNG と apple-touch-icon 付き）
 ├── assets/
 │   ├── style.css              スタイル（朱紅・白・淡青）
 │   └── app.js                 検索・言語判定・異体字・モーダル

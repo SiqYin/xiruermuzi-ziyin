@@ -162,6 +162,7 @@ Press `Esc`, click the backdrop or use the close button to dismiss it.
 ```text
 xiruermuzi-ziyin/
 ├── index.html                 lookup page
+├── favicon.ico                browser tab icon (vermilion 明; 16/32 PNG and apple-touch-icon included)
 ├── assets/
 │   ├── style.css              styles (vermilion, white, pale blue)
 │   └── app.js                 search, language detection, variants, modal

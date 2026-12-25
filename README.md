@@ -164,6 +164,7 @@
 ```text
 xiruermuzi-ziyin/
 ├── index.html                 查詢頁面
+├── favicon.ico                網址列圖示（朱紅「明」字；另備 16／32 PNG 與 apple-touch-icon）
 ├── assets/
 │   ├── style.css              樣式（朱紅、素白、淡青）
 │   └── app.js                 查詢、語言判定、異體對映、浮窗
