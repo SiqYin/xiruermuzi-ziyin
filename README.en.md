@@ -7,7 +7,7 @@
 > An online lookup for single-character readings in the *Xiru Ermuzi* (西儒耳目資). Each character is shown with **this scheme's pinyin**, **Unt's IPA transcription** and the **original Xiru Ermuzi spelling**, together with fanqie, xiaoyun and she number. The interface is available in Chinese (Taiwan Traditional), English and Japanese; it is chosen automatically from the system language and IP region, and can also be switched at the top right.
 
 - **Live site**: <https://siqyin.github.io/xiruermuzi-ziyin/>
-- **Coverage**: 10,453 characters / 14,480 readings (2,983 polyphonic characters)
+- **Coverage**: 10,453 characters / 14,472 readings (2,984 polyphonic characters)
 - **Languages**: 中文（臺灣正體）· English · 日本語
 - **Palette**: vermilion `#B03A2E` · paper white `#FCFAF5` · pale blue `#E9F4F9` · gold `#B4924F`, inspired by late-Ming woodblock printing, vermilion seals and pale-blue writing paper
 - **Character forms**: simplified, traditional, Hong Kong/Taiwan standard and variant characters are all mapped to the source head characters
@@ -167,7 +167,7 @@ xiruermuzi-ziyin/
 │   └── app.js                 search, language detection, variants, modal
 ├── images/                    localized figures (overview, spelling rules)
 ├── data/
-│   ├── xiru.json              characters and readings (10,453 / 14,480)
+│   ├── xiru.json              characters and readings (10,453 / 14,472)
 │   ├── variants.json          variant map, standard and simplified forms
 │   └── i18n.json              Chinese / English / Japanese UI strings
 ├── tools/
