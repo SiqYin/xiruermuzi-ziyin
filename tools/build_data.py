@@ -326,8 +326,37 @@ def main():
             dedup.append(it)
         records.append({"character": ch, "readings": dedup})
 
+    # AI 推導讀音（原表未收、由韻書與粵音折合）：不覆蓋原表，獨立標記 derived
+    ai_path = ROOT / "tools" / "ai_derived.tsv"
+    if ai_path.exists():
+        ai_readings = defaultdict(list)
+        ai_seen = set()
+        for r in csv.DictReader(ai_path.read_text(encoding="utf-8").splitlines(), delimiter="\t"):
+            ch = r["字"]
+            if ch in readings:
+                continue
+            key = (r["拼音"], r["调"], unicodedata.normalize("NFC", r["IPA"]))
+            if (ch, key) in ai_seen:
+                continue
+            ai_seen.add((ch, key))
+            ai_readings[ch].append({
+                "pinyin": r["拼音"], "tone": int(r["调"]), "xiru": r["西儒"],
+                "ipa": unicodedata.normalize("NFC", r["IPA"]), "ipa_sup": r["IPA_sup"],
+                "value": r["调值"], "initial": r["声母"], "final": r["韵母"],
+                "fanqie": r["反切"], "she": r["摄号"], "half": r["半圈"] == "是",
+                "derived": True, "src": r["来源"], "note": r["备注"], "pos": r["中古地位"],
+            })
+        ai_chars = 0
+        for ch in sorted(ai_readings, key=ord):
+            items = sorted(ai_readings[ch], key=lambda r: (tone_rank.get(r["tone"], 9), r["pinyin"], r["xiru"]))
+            records.append({"character": ch, "readings": items})
+            ai_chars += 1
+        print(f"AI 推導字頭 {ai_chars}、讀音 {sum(len(v) for v in ai_readings.values())}")
+        records.sort(key=lambda r: ord(r["character"]))
+
     print(f"字頭 {len(records)}、讀音 {sum(len(r['readings']) for r in records)}")
-    mapping, std, simp = build_variants(set(readings.keys()))
+    all_chars = {r["character"] for r in records}
+    mapping, std, simp = build_variants(all_chars)
     print(f"異體對映 {len(mapping)} 個字、規範字形 std {len(std)}、simp {len(simp)}")
 
     (OUT / "xiru.json").write_text(

@@ -18,7 +18,8 @@ zh = {
         "拼音：本方案拼寫，數字 1–5 表聲調",
         "國際音標：Unt 轉寫，右上角數字為調值",
         "西儒原書注音：原書聲母字母＋小韻（含原調號）",
-        "反切：原書反切上字＋下字"
+        "反切：原書反切上字＋下字",
+        "金色框線為原表未收、由韻書與粵音折合之理論讀音（標註「AI推導」）"
     ],
     "schemeBar": "西儒耳目資音系：21 聲母 · 62 韻母 · 五聲調（陰平 1、陽平 2、上聲 3、去聲 4、入聲 5）",
     "schemeMore": "查看音系與方案說明",
@@ -36,6 +37,7 @@ zh = {
     "labelStd": "規範字形",
     "labelSimp": "簡體",
     "labelHalf": "半圈字",
+        "labelAI": "AI推導",
     "labelQueryChar": "查詢字",
     "labelPinyinResults": "拼音反查",
     "labelVariantNote": "異體對應",
@@ -82,7 +84,8 @@ en = {
         "Pinyin: spelling of this scheme; digits 1–5 mark the tone",
         "IPA: Unt transcription; the superscript figures show the tone value",
         "Original Xiru Ermuzi spelling: source initial letter + final with its tone mark",
-        "Fanqie: source upper + lower fanqie characters"
+        "Fanqie: source upper + lower fanqie characters",
+        "Gold-bordered readings are theoretical forms derived from rime books and Cantonese for characters absent from the source table (marked “AI-derived”)"
     ],
     "schemeBar": "Xiru Ermuzi phonology: 21 initials · 62 finals · five tones (yin-ping 1, yang-ping 2, shang 3, qu 4, ru 5)",
     "schemeMore": "About the phonology and scheme",
@@ -100,6 +103,7 @@ en = {
     "labelStd": "Standard form",
     "labelSimp": "Simplified",
     "labelHalf": "Half-circle character",
+        "labelAI": "AI-derived",
     "labelQueryChar": "Queried character",
     "labelPinyinResults": "Pinyin reverse lookup",
     "labelVariantNote": "Variant mapping",
@@ -146,7 +150,8 @@ ja = {
         "拼音：本方案の表記。数字 1–5 は声調を表す",
         "国際音標：Unt 転写。右上の数字は調値",
         "西儒原書注音：原書の声母字母＋小韻（原声調記号つき）",
-        "反切：原書の反切上字＋下字"
+        "反切：原書の反切上字＋下字",
+        "金色の枠線は原表に未収録で、韻書と粤音から折合した理論上の読音（「AI推定」と表示）"
     ],
     "schemeBar": "西儒耳目資の音系：声母 21・韻母 62・五声調（陰平 1、陽平 2、上声 3、去声 4、入声 5）",
     "schemeMore": "音系と方案の説明を見る",
@@ -164,6 +169,7 @@ ja = {
     "labelStd": "規範字形",
     "labelSimp": "簡体字",
     "labelHalf": "半圏字",
+        "labelAI": "AI推定",
     "labelQueryChar": "検索字",
     "labelPinyinResults": "拼音逆引き",
     "labelVariantNote": "異体字対応",

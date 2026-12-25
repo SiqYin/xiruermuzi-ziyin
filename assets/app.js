@@ -248,7 +248,7 @@
   }
 
   function renderReading(r) {
-    var h = '<div class="reading"><div class="read-main">';
+    var h = '<div class="reading' + (r.derived ? ' derived' : '') + '"><div class="read-main">';
     h += '<span class="py" title="' + esc(t('labelPinyin')) + '">' + esc(r.pinyin) +
       '<span class="tn">' + esc(r.tone) + '</span></span>';
     h += '<span class="ipa" title="' + esc(t('labelIpa')) + '">[' + esc(r.ipa) +
@@ -258,9 +258,14 @@
     h += '</div><div class="read-sub">';
     h += '<span class="tag tone-tag">' + esc(toneName(r.tone)) + ' ' + esc(r.value) + '</span>';
     if (r.half) h += '<span class="tag half-tag">' + esc(t('labelHalf')) + '</span>';
+    if (r.derived) {
+      var tip = [r.src, r.note].filter(Boolean).join(' · ');
+      h += '<span class="tag ai-tag" title="' + esc(tip) + '">' + esc(t('labelAI')) + '</span>';
+    }
     if (r.fanqie) h += '<span class="kv">' + esc(t('labelFanqie')) + ' <b>' + esc(r.fanqie) + '</b></span>';
     h += '<span class="kv">' + esc(t('labelXiaoyun')) + ' <b>' + esc(r.final) + '</b></span>';
     if (r.she) h += '<span class="kv">' + esc(t('labelShe')) + ' <b>' + esc(r.she) + '</b></span>';
+    if (r.derived && r.note) h += '<span class="kv ai-note">' + esc(r.note) + '</span>';
     h += '</div></div>';
     return h;
   }

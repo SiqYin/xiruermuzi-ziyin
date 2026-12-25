@@ -262,6 +262,11 @@ body {
 }
 .tone-tag { background: var(--red-soft); border: 1px solid var(--red-line); color: var(--red-deep); }
 .half-tag { background: #FFF6E6; border: 1px solid #E7D2A8; color: #7B5A18; }
+.ai-tag { background: #FFF1C9; border: 1px solid #D9AE45; color: #8A5A00; font-weight: 700; }
+.reading.derived { background: #FFFAEA; border-color: #E9CE85; border-left-color: #D9AE45; }
+.reading.derived .py { color: #8A5A00; }
+.reading.derived .py .tn { color: #B07A10; }
+.ai-note { color: #9A7A3A; }
 .kv b { font-weight: 600; color: #584A40; }
 .read-sub .sep { color: var(--gold); }
 
