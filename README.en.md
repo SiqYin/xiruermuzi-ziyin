@@ -227,5 +227,5 @@ We gratefully acknowledge these sources and their authors.
 ## 12. AI-derived readings (characters absent from the source table)
 
 - Compared with the rime-cantonese syllabary: 27,006 Chinese characters have Cantonese readings, of which 17,208 are absent from the Xiru Ermuzi source table (10,453 characters).
-- `tools/ai_derived.tsv` provides 20,229 theoretical readings (at least one per character) for these 17,208 characters. They are all marked “AI-derived” and shown with a gold frame in the result cards.
+- `tools/ai_derived.tsv` provides 25,433 theoretical readings (at least one per character) for these 17,208 characters. They are all marked “AI-derived” and shown with a gold frame in the result cards.
 - Derivation order: rime-book positions first (Qieyun Zhengxin / Guangyun / Jiyun) matched to source-table small rhymes; then variant-character mapping; then Cantonese homophones (same jyutping, matching Mandarin and consistent with rime books); finally syllable-level Cantonese correspondence. The original `tools/source.tsv` is untouched.
